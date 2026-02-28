@@ -1,0 +1,44 @@
+.app {
+  min-height: 100vh;
+  background-color: #141414;
+}
+
+.main-content {
+  padding: 20px;
+  padding-top: 0;
+}
+
+.error-message {
+  background-color: #e50914;
+  color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.error-message p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.error-message small {
+  font-size: 14px;
+  display: block;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 20px;
+  color: #aaa;
+  margin-top: 20px;
+}
+
+.no-movies {
+  text-align: center;
+  padding: 40px;
+  font-size: 20px;
+  color: #aaa;
+  margin-top: 20px;
+}
